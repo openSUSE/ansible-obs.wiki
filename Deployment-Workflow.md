@@ -8,15 +8,15 @@ You should need to do this only once, unless something in the setup changes.
 1. Set the correct SSH hostname in [inventory/production.yml](https://github.com/openSUSE/ansible-obs/blob/master/inventory/production.yml).
 The SSH hostname needs to match the one that points to the reference instance in your SSH config usually found in `~/.ssh/config`. Ask someone in the team if you don't have the reference instance in your SSH config.
 2. Set the correct credentials and information regarding the GitHub Deployments and Rocket Chat webhooks as described 
-[here](https://github.com/openSUSE/ansible-obs/wiki/Configuration#set-up-credentials-for-github-and-rocketchat)
+[here](https://github.com/openSUSE/ansible-obs/wiki/Configuration#set-up-credentials-for-github-and-rocketchat).
 3. Ensure `obs` is configured as one of your hosts, so can access the reference server via SSH.
 
 ### Deploying
 
 1. Check that your VPN is working and you can access the reference server.
-2. Be aware of the changes you are going to introduce. You will detect if there is any migration and it will be easier to solve any possible failure after deployment.
-3. Check if there is monkey patch in the server and act accordingly.
-4. Deploy! Use the correct playbook depending on the case:
+2. Check the diff of the changes you are going to introduce with `obs_deploy check-diff` from [obs_deploy](https://github.com/vpereira/obs_deploy). If there are database/data migrations or anything requiring special care, it will be easier to solve any possible failure after deployment.
+3. Check if there is a monkey patch in the server and act accordingly.
+4. Deploy! Use the correct playbook depending on the changes to be deployed:
     
     * Most of the time we deploy only code changes that don't introduce any changes on the database schema or require to stop the Apache Server for other reasons. Ansible will abort the operation in case the package contains one/multiple database/data migration(s). If that is the case, check the other options below.
     ```
@@ -35,7 +35,7 @@ The SSH hostname needs to match the one that points to the reference instance in
 
 ### Extras
 
-We can use `obs_deploy` which provides useful information to anyone about to deploy:
+We can use [obs_deploy](https://github.com/vpereira/obs_deploy) which provides useful information to anyone about to deploy:
 
 * `obs_deploy check-diff` displays the changes that are going to apply.
 * `obs_deploy pending-migration` will let you know if there is any pending migration.
