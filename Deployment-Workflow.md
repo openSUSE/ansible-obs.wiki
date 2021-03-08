@@ -41,4 +41,4 @@ We can use [obs_deploy](https://github.com/vpereira/obs_deploy) which provides u
 * `obs_deploy pending-migration` will let you know if there is any pending migration.
 * `obs_deploy available-package` displays the currently available package version.
 
-Run `bin/obs_deploy --help` to discover more interesting commands.
+Run `obs_deploy --help` to discover more interesting commands.
