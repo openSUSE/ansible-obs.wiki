@@ -6,7 +6,7 @@ DESCRIBED SHOULD BE TREATED WITH CAUTION
 You should need to do this only once, unless something in the setup changes.
 
 1. Set the correct SSH hostname in [inventory/production.yml](https://github.com/openSUSE/ansible-obs/blob/master/inventory/production.yml).
-The SSH hostname needs to match the one that points to the reference instance in your SSH config usually found in `~/.ssh/config`. Ask someone in the team if you don't have the reference instance in your SSH config.
+The SSH hostname needs to match the one that points to the reference instance in your SSH config usually found in `~/.ssh/config`. Ask someone in the team if you don't.
 2. Set the correct credentials and information regarding the GitHub Deployments and Rocket Chat webhooks as described 
 [here](https://github.com/openSUSE/ansible-obs/wiki/Configuration#set-up-credentials-for-github-and-rocketchat).
 3. Ensure `obs` is configured as one of your hosts, so can access the reference server via SSH.
