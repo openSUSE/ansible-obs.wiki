@@ -5,7 +5,8 @@
 2. Ensure `obs` is configured as one of your hosts, so can access the reference server via SSH.
 3. Check that your VPN is working and you can access the reference server.
 4. Be aware of the changes you are going to introduce. You will detect if there is any migration and it will be easier to solve any possible failure after deployment.
-5. Deploy! Use the correct playbook depending on the case:
+5. Check if there is Monkey Patch in the server and act accordingly.
+6. Deploy! Use the correct playbook depending on the case:
     * `ansible-playbook -i inventory/production.yml deploy_without_migration.yml -vv`
     * `ansible-playbook -i inventory/production.yml deploy_with_migration_without_downtime.yml -vv`
     * `ansible-playbook -i inventory/production.yml deploy_with_migration.yml -vv`
