@@ -7,6 +7,6 @@ variables using the `dotenv` gem.
 
 Just rename the template file in the root folder of the project and fill out the corresponding fields:
 ```
-mv .env.template .env
+cp .env.template .env
 vi .env
 ```
