@@ -10,6 +10,7 @@ The SSH hostname needs to match the one that points to the reference instance in
 2. Set the correct credentials and information regarding the GitHub Deployments and Rocket Chat webhooks as described 
 [here](https://github.com/openSUSE/ansible-obs/wiki/Configuration#set-up-credentials-for-github-and-rocketchat).
 3. Ensure `obs` is configured as one of your hosts, so can access the reference server via SSH.
+4. If you are not on openSUSE Tumbleweed/Leap, run the following command to install zypper-related commands for Ansible: `ansible-galaxy collection install community.general`
 
 ### Deploying
 
