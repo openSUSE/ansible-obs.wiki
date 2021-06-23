@@ -15,7 +15,9 @@ The SSH hostname needs to match the one that points to the reference instance in
 ### Deploying
 
 1. Check that your VPN is working and you can access the reference server.
-2. Check the diff of the changes you are going to introduce with `obs_deploy check-diff` (this is from [obs_deploy](https://github.com/vpereira/obs_deploy) and it's in the `bin` directory of `ansible-obs`). If there are database/data migrations or anything requiring special care, it will be easier to solve any possible failure after deployment.
+2. Check the diff of the changes you are going to introduce and if there are database/data migrations or anything requiring special care, it will be easier to solve any possible failure after deployment. Two possible ways to do this, it depends on what you prefer:
+- `obs_deploy check-diff` (this is from [obs_deploy](https://github.com/vpereira/obs_deploy) and it's in the `bin` directory of `ansible-obs`). 
+- Directly on GitHub at https://github.com/openSUSE/open-build-service/compare/commit1...commit2. `commit1` is the version currently deployed, you get it from `obs_deploy deployed-version`. `commit2` is the version to be deployed, you get it from `obs_deploy available-package` by taking the commit SHA from the output (as highlighted here: _Available package: obs-api-2.11~alpha.20210623T143055.`cb94d5bb1c`-12578.1.noarch.rpm_)
 3. Check if there is a monkey patch in the server and act accordingly.
 4. Deploy! Use the correct playbook depending on the changes to be deployed:
     
