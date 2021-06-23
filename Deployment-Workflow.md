@@ -15,7 +15,7 @@ The SSH hostname needs to match the one that points to the reference instance in
 ### Deploying
 
 1. Check that your VPN is working and you can access the reference server.
-2. Check the diff of the changes you are going to introduce with `obs_deploy check-diff` from [obs_deploy](https://github.com/vpereira/obs_deploy). If there are database/data migrations or anything requiring special care, it will be easier to solve any possible failure after deployment.
+2. Check the diff of the changes you are going to introduce with `bin/obs_deploy check-diff` from [obs_deploy](https://github.com/vpereira/obs_deploy). If there are database/data migrations or anything requiring special care, it will be easier to solve any possible failure after deployment.
 3. Check if there is a monkey patch in the server and act accordingly.
 4. Deploy! Use the correct playbook depending on the changes to be deployed:
     
