@@ -41,6 +41,6 @@ The SSH hostname needs to match the one that points to the reference instance in
 We can use [obs_deploy](https://github.com/vpereira/obs_deploy) which provides useful information to anyone about to deploy:
 
 * `obs_deploy check-diff` displays the changes that are going to apply.
-* `obs_deploy pending-migration` will let you know if there is any pending migration.
+* `obs_deploy pending-migrations` will let you know if there is any pending migration.
 * `obs_deploy available-package` displays the currently available package version.
 * `obs_deploy --help` to discover more interesting commands.
