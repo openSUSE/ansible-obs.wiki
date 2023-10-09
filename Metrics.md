@@ -2,7 +2,7 @@ For the record, we paste here the times we get in the output of some ansible-obs
 
 * **Date:** 2023/10/09
 * **Changes:** https://github.com/openSUSE/open-build-service/compare/c66dc31a883d2e5d4ca8fffd34a44c17b568e857...9161e18f949d4ce448677f0254ff6194852ca8a8
-* **Playbook:** ansible-playbook -i inventory/production.yml deploy_with_migration_without_downtime.yml
+* **Playbook:** deploy_with_migration_without_downtime.yml
 
 ```
 Monday 09 October 2023  09:19:14 +0000 (0:00:03.237)       0:02:22.854 ******** 
