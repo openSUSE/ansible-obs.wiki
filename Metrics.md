@@ -4,7 +4,7 @@ For the record, we paste here the times we get in the output of some ansible-obs
 * **Operator**: Saray
 * **Changes:** https://github.com/openSUSE/open-build-service/compare/4bd649e59a04ee58b53000ddc32d3e7b3d40117a...9cf363001075a07b7c52eed172c58fed00dcc4cc
 * **Playbook:** deploy_with_migration_without_downtime.yml
-* Observations: only data migrations
+* **Observations:** only data migrations
 
 ```
 PLAY [Deploy obs-api package] *******************************************************
@@ -136,9 +136,10 @@ obs                        : ok=21   changed=10   unreachable=0    failed=0    s
 * **Operator**: Saray
 * **Changes:** https://github.com/openSUSE/open-build-service/compare/9161e18f949d4ce448677f0254ff6194852ca8a8...791b07c00d1ab5b8fe6d7c417141b3816f9c9bbf
 * **Playbook:** deploy_with_migration_without_downtime.yml
-* Observations: only data migrations
+* **Observations:** only data migrations
 
 ```
+
 PLAY [Deploy obs-api package] ********************************************************************************************
 
 TASK [Gathering Facts] ***************************************************************************************************
@@ -278,8 +279,7 @@ include_role : run_migrations --------------------------------------------------
 deploy : debug task ----------------------------------------------------------------------------------------------- 0.27s
 include_tasks ----------------------------------------------------------------------------------------------------- 0.20s
 include_role : deploy --------------------------------------------------------------------------------------------- 0.19s
-saraycp@ef4441c9da1b:~/ansible-obs>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ```
+```                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 
 ---
 
@@ -287,7 +287,8 @@ saraycp@ef4441c9da1b:~/ansible-obs>
 * **Operator**: Saray
 * **Changes:** https://github.com/openSUSE/open-build-service/compare/c66dc31a883d2e5d4ca8fffd34a44c17b568e857...4bd649e59a04ee58b53000ddc32d3e7b3d40117a
 * **Playbook:** deploy_with_migration_without_downtime.yml
-* Observations: only data migrations
+* **Observations:** only data migrations
+
 
 ```
 Monday 09 October 2023  09:19:14 +0000 (0:00:03.237)       0:02:22.854 ******** 
@@ -312,4 +313,5 @@ include_role : enable_flipper_features_for_group ------------------------- 0.09s
 include_role : run_migrations -------------------------------------------- 0.09s
 include_tasks ------------------------------------------------------------ 0.09s
 include_tasks ------------------------------------------------------------ 0.08s
+
 ```
